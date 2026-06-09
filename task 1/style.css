@@ -1,0 +1,20 @@
+.portfolio{
+    width:450px;
+    margin:auto;
+    padding: 20px;
+    border: 1px;
+    border-radius: 10px;
+}
+
+
+.profile-img{
+    width: 150px;
+    border-radius: 50;
+}
+
+.portfolio-box{
+    width: 500px;
+    margin: auto;
+
+}
+
